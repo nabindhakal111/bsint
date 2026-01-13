@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | BS International Pvt Ltd</title>
+  <meta
+    name="description"
+    content="Contact BS International Pvt Ltd for inquiries, bulk orders, and collaborations. Located in Dhapakhel, Lalitpur, Nepal."
+  />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">BS International</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header bg-primary text-white text-center py-5" style="margin-top: 56px;">
+    <div class="container">
+      <h1 class="display-4 fw-bold mb-3">Get In Touch</h1>
+      <p class="lead">We're here to answer your questions and discuss your bulk order needs</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Contact Form -->
+        <div class="col-lg-6">
+          <div class="card shadow-sm border-0 h-100">
+            <div class="card-body p-4">
+              <h4 class="mb-4">Send Us a Message</h4>
+              <form id="contactForm">
+                <div class="mb-3">
+                  <label for="name" class="form-label">Full Name *</label>
+                  <input type="text" class="form-control" id="name" name="name" placeholder="John Doe" required>
+                </div>
+
+                <div class="mb-3">
+                  <label for="email" class="form-label">Email Address *</label>
+                  <input type="email" class="form-control" id="email" name="email" placeholder="john@example.com" required>
+                </div>
+
+                <div class="mb-3">
+                  <label for="phone" class="form-label">Mobile Number *</label>
+                  <input type="tel" class="form-control" id="phone" name="phone" placeholder="+977-9XXXXXXXXX" required>
+                </div>
+
+                <div class="mb-3">
+                  <label for="subject" class="form-label">Subject</label>
+                  <select class="form-select" id="subject" name="subject">
+                    <option value="">Select a topic...</option>
+                    <option value="bulk-order">Bulk Order Inquiry</option>
+                    <option value="collaboration">Collaboration Opportunity</option>
+                    <option value="product-info">Product Information</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+
+                <div class="mb-3">
+                  <label for="message" class="form-label">Message *</label>
+                  <textarea class="form-control" id="message" name="message" rows="4" placeholder="Tell us about your requirements..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-send me-2" viewBox="0 0 16 16">
+                    <path d="M15.854.146a.5.5 0 0 1 .11.54l-5.819 14.547a.75.75 0 0 1-1.329.124l-3.178-4.995L.643 7.184a.75.75 0 0 1 .124-1.33L15.314.037a.5.5 0 0 1 .54.11ZM6.636 10.07l2.761 4.338L14.13 2.576 6.636 10.07Zm6.787-8.201L1.591 6.602l4.339 2.76 7.494-7.493Z"/>
+                  </svg>
+                  Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="col-lg-6">
+          <div class="card shadow-sm border-0 mb-4">
+            <div class="card-body p-4">
+              <h4 class="mb-4">Contact Information</h4>
+              
+              <div class="mb-4">
+                <div class="d-flex align-items-start mb-3">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#2563eb" class="bi bi-geo-alt-fill me-3 flex-shrink-0" viewBox="0 0 16 16">
+                    <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10zm0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/>
+                  </svg>
+                  <div>
+                    <strong class="d-block mb-1">Our Office</strong>
+                    <p class="mb-0 text-muted">BS International Pvt Ltd<br>Dhapakhel-23, Lalitpur Metropolitan City<br>Nepal</p>
+                  </div>
+                </div>
+
+                <div class="d-flex align-items-start mb-3">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#2563eb" class="bi bi-telephone-fill me-3 flex-shrink-0" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z"/>
+                  </svg>
+                  <div>
+                    <strong class="d-block mb-1">Phone</strong>
+                    <p class="mb-0"><a href="tel:+97715275083" class="text-decoration-none text-muted">+977-015275083</a></p>
+                    <p class="mb-0"><a href="tel:+9779851158989" class="text-decoration-none text-muted">+977-9851158989</a></p>
+                  </div>
+                </div>
+
+                <div class="d-flex align-items-start mb-3">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#2563eb" class="bi bi-envelope-fill me-3 flex-shrink-0" viewBox="0 0 16 16">
+                    <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555ZM0 4.697v7.104l5.803-3.558L0 4.697ZM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757Zm3.436-.586L16 11.801V4.697l-5.803 3.546Z"/>
+                  </svg>
+                  <div>
+                    <strong class="d-block mb-1">Email</strong>
+                    <p class="mb-0"><a href="mailto:bsinternational1213@gmail.com" class="text-decoration-none text-muted">bsinternational1213@gmail.com</a></p>
+                  </div>
+                </div>
+
+                <div class="d-flex align-items-start">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#2563eb" class="bi bi-clock-fill me-3 flex-shrink-0" viewBox="0 0 16 16">
+                    <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/>
+                  </svg>
+                  <div>
+                    <strong class="d-block mb-1">Working Hours</strong>
+                    <p class="mb-0 text-muted">Monday – Friday: 9:00 AM – 5:00 PM</p>
+                    <p class="mb-0 text-muted">Saturday: 10:00 AM – 2:00 PM</p>
+                    <p class="mb-0 text-muted">Sunday: Closed</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Map -->
+          <div class="card shadow-sm border-0">
+            <div class="card-body p-0">
+              <div class="ratio ratio-16x9">
+                <iframe 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3533.5!2d85.3!3d27.65!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjfCsDM5JzAwLjAiTiA4NcKwMTgnMDAuMCJF!5e0!3m2!1sen!2snp!4v1234567890" 
+                  style="border:0;" 
+                  allowfullscreen="" 
+                  loading="lazy" 
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Info Cards -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="row g-4 text-center">
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm p-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" class="text-primary mb-3 mx-auto" viewBox="0 0 16 16">
+              <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm.93-9.412-1 4.705c-.07.34.029.533.304.533.194 0 .487-.07.686-.246l-.088.416c-.287.346-.92.598-1.465.598-.703 0-1.002-.422-.808-1.319l.738-3.468c.064-.293.006-.399-.287-.47l-.451-.081.082-.381 2.29-.287zM8 5.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/>
+            </svg>
+            <h5 class="fw-bold mb-3">Bulk Orders</h5>
+            <p class="text-muted mb-0">We specialize in large-scale production with consistent quality and timely delivery.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm p-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" class="text-primary mb-3 mx-auto" viewBox="0 0 16 16">
+              <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2zm13 2.383-4.708 2.825L15 11.105V5.383zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741zM1 11.105l4.708-2.897L1 5.383v5.722z"/>
+            </svg>
+            <h5 class="fw-bold mb-3">Quick Response</h5>
+            <p class="text-muted mb-0">We respond to all inquiries within 24 hours during business days.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm p-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" class="text-primary mb-3 mx-auto" viewBox="0 0 16 16">
+              <path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5zM1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4H1z"/>
+            </svg>
+            <h5 class="fw-bold mb-3">Factory Visits</h5>
+            <p class="text-muted mb-0">Schedule a visit to see our production facility and discuss your requirements.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 mb-4 mb-lg-0">
+          <h5 class="fw-bold mb-3">BS International Pvt Ltd</h5>
+          <p class="text-muted">Professional garment manufacturer specializing in bulk production under brands Tribe and Ascent.</p>
+        </div>
+        <div class="col-lg-4 mb-4 mb-lg-0">
+          <h5 class="fw-bold mb-3">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index.html" class="text-muted text-decoration-none">Home</a></li>
+            <li class="mb-2"><a href="products.html" class="text-muted text-decoration-none">Products</a></li>
+            <li class="mb-2"><a href="about.html" class="text-muted text-decoration-none">About Us</a></li>
+            <li class="mb-2"><a href="contact.html" class="text-muted text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h5 class="fw-bold mb-3">Contact Info</h5>
+          <p class="text-muted mb-2">Dhapakhel-23, Lalitpur, Nepal</p>
+          <p class="text-muted mb-2">Phone: +977-015275083</p>
+          <p class="text-muted mb-2">Mobile: +977-9851158989</p>
+          <p class="text-muted">Email: bsinternational1213@gmail.com</p>
+        </div>
+      </div>
+      <hr class="my-4 bg-secondary">
+      <div class="text-center text-muted">
+        <p class="mb-0">© 2026 BS International Pvt Ltd. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
